@@ -4,6 +4,10 @@
 
 **Szerző:** Vörös Richárd – mérnök informatikus, rendszerszervező
 
+## A szerzőről
+
+Vörös Richárd adatelemzéssel, rendszerszervezéssel, folyamatfejlesztéssel és automatizálással foglalkozik. Szakmai szemléletének középpontjában az ismétlődő munkafolyamatok egyszerűsítése, az adatok megbízhatóságának javítása és a megalapozott döntéshozatal támogatása áll. Informatikai és gyakorlati gazdasági tapasztalatait olyan megoldások kialakításában ötvözi, amelyek az üzleti problémák megértését és az információk hasznosítását segítik.
+
 ### 1. A projekt célja
 Több, eltérő szerkezetű adatforrás integrálásával olyan elemzési környezet kialakítása, amely támogatja a gazdasági és működési folyamatok megértését, a kockázatok felismerését és a stratégiai döntések előkészítését. A gyakorlati alkalmazási terület az agrárgazdaság.
 
@@ -72,3 +76,15 @@ A szerző feladata volt annak meghatározása is, hogy az elemzés milyen üzlet
 ## Szakmai dokumentáció
 - [Elemzési megközelítés](methodology.md)
 - [Adatminőség és validáció](data-quality.md)
+
+## A dokumentáció elkészítése
+
+A projekt és a szakmai dokumentáció Python, CSV, Git, GitHub és Markdown használatával, mesterséges intelligencián alapuló eszközök támogatásával készült. A kutatási célok, szakmai döntések, értelmezés és ellenőrzés a szerző feladatai voltak.
+
+## Szerzői jog és licenc
+
+© 2026 Vörös Richárd.
+
+A nyilvános portfólió saját készítésű szövegei és ábrái a [Creative Commons Nevezd meg! – Ne add el! – Ne változtasd! 4.0 Nemzetközi (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.hu) licenc alapján használhatók fel. Változatlan formában, a szerző feltüntetésével, nem kereskedelmi célra megoszthatók. Módosított változat terjesztéséhez vagy kereskedelmi felhasználáshoz külön engedély szükséges.
+
+A licenc nem terjed ki a nem nyilvános kutatási dokumentációra, adatállományokra, számításokra és eredményekre, illetve harmadik felek önálló jogvédelem alatt álló tartalmaira.
